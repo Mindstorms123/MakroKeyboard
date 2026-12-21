@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "MakroKeyboard"
+abstract: "Six-key macro pad built with an ESP32-C3 and Cherry-style switches, with Arduino firmware and a Python host script for Windows."
+authors:
+  - given-names: Leon
+    family-names: Wüste
+    orcid: "https://orcid.org/0009-0008-8764-7443"
+repository-code: "https://github.com/Mindstorms123/MakroKeyboard"
+license: CC-BY-NC-4.0
+keywords:
+  - ESP32
+  - macro keyboard
+  - Arduino
+  - embedded systems
