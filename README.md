@@ -1,4 +1,6 @@
 # MakroKeyboard
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25489526.svg)](https://doi.org/10.5281/zenodo.25489526)
+
 Script for a Makrokeyboards using an ESP32 and Cherrylike switches
 
 Stuff I used:
