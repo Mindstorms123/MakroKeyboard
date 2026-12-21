@@ -1,7 +1,8 @@
 # MakroKeyboard
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25489525.svg)](https://doi.org/10.5281/zenodo.25489525)
-[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE)
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-lightgrey.svg)](LICENSE)
+[![Build](https://github.com/Mindstorms123/MakroKeyboard/actions/workflows/build.yml/badge.svg)](https://github.com/Mindstorms123/MakroKeyboard/actions/workflows/build.yml)
 
 Firmware and PC software for a six-key macro pad. An ESP32-C3 reads the keys and sends a short command over USB; a small Python program on a Windows PC turns each command into a shortcut.
 
@@ -80,7 +81,9 @@ If the pad is not found, check its port in the Device Manager. The script looks 
 
 ## License
 
-The firmware and the scripts are © 2026 Leon Wüste, licensed under [Creative Commons Attribution-NonCommercial 4.0 International](LICENSE). The case and keycap designs keep their own licenses on MakerWorld.
+The firmware and the scripts are © 2026 Leon Wüste, licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE): you may use, change and share them for any noncommercial purpose, such as private use, study, research or charities. Commercial use is not allowed. This makes the project source-available, not open source in the OSI sense. Releases up to v1.0.1 were published under CC BY-NC 4.0.
+
+The case and keycap designs keep their own licenses on MakerWorld.
 
 ## Citation
 
